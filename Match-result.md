@@ -5,5 +5,7 @@
 1. 試合結果フォームで(対戦相手・自チーム得点 失点・勝敗・試合考察)を入力してください。
    ![試合結果入力](https://user-images.githubusercontent.com/58724990/84636999-345ca800-af30-11ea-8fc1-5b49716dd0c4.png)
 1. 登録した情報はメニュータグ(スコア・試合結果)のスコアボードページに表示されます。また試合結果を修正・削除する場合は右側のボタンから行ってください。
-   ![い (2)](https://user-images.githubusercontent.com/58724990/84637794-15aae100-af31-11ea-9e6a-c1b8333fd66e.png)
+   ![スコアボード (2)](https://user-images.githubusercontent.com/58724990/85190102-ec52d200-b2ef-11ea-9283-89b77fa24312.png)
+
+
 
