@@ -9,4 +9,4 @@
 1. 投手の場合(投球イニング・被安打・奪三振・被本塁打・自責点・被四死球)を入力。
    ![投手登録 (2)](https://user-images.githubusercontent.com/58724990/84639935-01b4ae80-af34-11ea-9c83-a00fd53da741.png)
 1. 登録した情報はメニュータグ(スコア・試合結果)のスコアボードページに表示されます。また、スコアの修正や削除をしたい場合は、同ページ成績一覧の右にスコア詳細がありますのでこちらから各選手の成績を変更してください。
-   ![成績紹介 (2)](https://user-images.githubusercontent.com/58724990/84640557-cff01780-af34-11ea-9b42-f2a6028300d8.png)
+   ![成績紹介3](https://user-images.githubusercontent.com/58724990/85228295-a72cbe00-b41d-11ea-9279-1f09c34db205.png)
